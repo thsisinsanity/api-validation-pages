@@ -15,6 +15,58 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "fence-contractor-scam-signs",
+    title: "5 Fence Contractor Scam Signs &mdash; And the 5 Checks That Catch Them Before You Pay",
+    description: "The BBB logged 81,925 home improvement fraud reports in 2024 with a $1,800 median loss. This post pairs each fence contractor red flag &mdash; full upfront payment, cash-only, homeowner-pulled permits &mdash; with the specific check that catches it.",
+    date: "2026-11-25",
+    readTime: "8 min read",
+    category: "Trade Guides",
+    faqs: [
+      {
+        question: "Is it normal for a fence contractor to ask for full payment upfront?",
+        answer: "No. Legitimate fence contractors collect 10&ndash;30% upfront to cover materials, with the remainder paid at milestones &mdash; typically when posts are set and again at completion. Full payment before any work begins is the most common structure for fence installation fraud.",
+      },
+      {
+        question: "Why is it a red flag if a fence contractor asks me to pull my own permit?",
+        answer: "Licensed contractors obtain permits themselves because their license number goes on the application. When a homeowner pulls the permit, they assume all legal liability for accidents during installation, code violations, fines, and failed inspections that can surface at resale.",
+      },
+      {
+        question: "How do I verify a fence contractor&apos;s license?",
+        answer: "Ask the contractor for their license number and state, then search your state contractor licensing board&apos;s website directly. Confirm the name matches, the license is active, the classification covers fence work, and there are no open disciplinary complaints. Never rely only on the number a contractor writes on their own quote.",
+      },
+      {
+        question: "What should I do if a fence contractor scammed me?",
+        answer: "File a complaint with your state contractor licensing board to trigger a formal investigation. Report to the FTC at reportfraud.ftc.gov and the BBB. If the amount is within your state&apos;s small claims limit &mdash; typically $5,000&ndash;$10,000 &mdash; you can sue without an attorney. If you paid by credit card, file a chargeback immediately.",
+      },
+    ],
+  },
+  {
+    slug: "septic-contractor-scam-signs",
+    title: "7 Septic Contractor Scam Signs &mdash; Including One That Fools Even Careful Homeowners",
+    description: "Septic work is underground and hard to verify &mdash; which is why fraud thrives. This post covers seven scam signs including the partial pump-out, staged evidence, and fake urgency, plus how to verify a license in a state/county split system.",
+    date: "2026-11-25",
+    readTime: "8 min read",
+    category: "Trade Guides",
+    faqs: [
+      {
+        question: "How much does a legitimate septic pump-out cost?",
+        answer: "A legitimate septic pump-out for a standard 1,000-gallon tank costs $300&ndash;$600. Offers below $150 &mdash; especially advertised as &quot;$99 pump-outs&quot; &mdash; are typically bait-and-switch pricing that leads to high-pressure upselling once the technician is on your property.",
+      },
+      {
+        question: "How do I know if my septic tank was actually pumped?",
+        answer: "A legitimate pump-out takes 30&ndash;60 minutes total and requires the technician to open both access lids, insert a vacuum hose, and pump the tank completely. Ask to see the truck gauge showing volume removed. If the technician was at your property for less than 20 minutes, the tank was likely not fully pumped.",
+      },
+      {
+        question: "Should I get a second opinion before agreeing to septic system replacement?",
+        answer: "Yes. Full septic system replacement costs $5,000&ndash;$30,000 or more and should only be recommended after a thorough inspection including camera lines, drain field evaluation, and documented failure evidence. A replacement recommendation after a brief visual inspection almost always warrants a second opinion from a different licensed contractor.",
+      },
+      {
+        question: "How do I verify a septic contractor&apos;s license?",
+        answer: "Septic licensing is often split between state and county agencies. Ask the contractor which license applies and for the license number, then verify it directly on the state health or environmental department website and your county health department database. Check disciplinary history alongside license status &mdash; complaints often appear months before formal action is taken.",
+      },
+    ],
+  },
+  {
     slug: "contractor-license-lookup",
     title: "The Complete 50-State Contractor License Lookup Directory (Plus What State Portals Don&apos;t Tell You)",
     description: "Every official contractor license lookup portal for all 50 states, what each portal actually shows, what status codes mean, and the five-check framework that fills the gaps state databases don&apos;t cover.",
