@@ -15,6 +15,58 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "water-heater-scam-signs",
+    title: "Water Heater Contractor Scam Warning Signs: What to Watch For Before You Pay",
+    description: "The most common water heater scam is recommending a full replacement when a repair would fix the problem. Here are the specific red flags that signal overcharging, unnecessary work, or a contractor who plans to disappear.",
+    date: "2026-11-26",
+    readTime: "7 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "What is the most common water heater contractor scam?",
+        answer: "Recommending a full replacement when a repair would solve the problem. A thermostat, anode rod, or pressure relief valve replacement costs $150&ndash;$400. A full unit replacement runs $1,000&ndash;$3,500. Contractors push the more expensive option by using urgency tactics and vague diagnoses that homeowners can&apos;t easily challenge.",
+      },
+      {
+        question: "What should a water heater replacement quote include?",
+        answer: "A legitimate quote should itemize the tank brand and model number, labor cost, permit fee, old unit disposal, and any additional venting or gas line work. A single lump-sum number with no breakdown is a red flag&mdash;you can&apos;t compare it to other bids or catch markups.",
+      },
+      {
+        question: "How do you know if you need a water heater repair or replacement?",
+        answer: "You likely need a repair if the problem is a leaking valve, inconsistent temperature, or discolored water. You likely need a replacement if the tank itself is leaking, corroded at the base, or is over 12 years old with repeated failures. Any diagnosis that skips this distinction and jumps straight to replacement is a warning sign.",
+      },
+      {
+        question: "How do you verify a water heater contractor before hiring?",
+        answer: "Check their state license status, license classification (should be plumbing or HVAC, not just general contractor), any disciplinary history on file, their BBB rating, and verified customer reviews. Disciplinary history is the check most homeowners skip&mdash;a pattern of unnecessary-work complaints won&apos;t be volunteered.",
+      },
+    ],
+  },
+  {
+    slug: "driveway-scam-signs",
+    title: "Driveway Contractor Scam Warning Signs Every Homeowner Should Know",
+    description: "Driveway sealing and paving scams are among the most reported home improvement frauds in the country. Here are the specific warning signs&mdash;from the leftover-asphalt pitch to motor oil applied as sealant&mdash;and how to verify any contractor before work starts.",
+    date: "2026-11-26",
+    readTime: "7 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "What is the driveway sealing scam?",
+        answer: "A door-to-door crew offers to seal your driveway using &apos;leftover material from a nearby job&apos; at a steep discount available today only. There is no leftover material&mdash;legitimate paving contractors don&apos;t produce significant excess. The pitch is designed to bypass research. Delaware&apos;s DOT warns: &apos;Very few legitimate paving contractors will sell their services door to door.&apos;",
+      },
+      {
+        question: "What do driveway scammers actually apply to your driveway?",
+        answer: "In documented cases, scammers have used hot motor oil or roofing tar instead of real asphalt sealant. The substance looks similar when fresh but provides no protection and damages the surface over time. Maryland consumer officials have specifically documented this practice.",
+      },
+      {
+        question: "What are the red flags of a driveway contractor scam?",
+        answer: "Key warning signs: unsolicited door knock, the leftover-material pitch, same-day-only pressure, cash-only or full upfront payment demand, no written contract, and an unmarked vehicle with no company branding. Any one warrants caution; multiple at once is a near-certain scam.",
+      },
+      {
+        question: "What should you do if a door-to-door driveway contractor approaches you?",
+        answer: "Decline and do not let them begin any inspection. Write down the vehicle make, color, and license plate. If they become aggressive, call the non-emergency police line&mdash;many jurisdictions treat uninvited contractor canvassing as a permitting violation. If you&apos;ve been scammed, report it to your state&apos;s consumer protection agency, the BBB, and local police.",
+      },
+    ],
+  },
+  {
     slug: "fence-contractor-scam-signs",
     title: "5 Fence Contractor Scam Signs &mdash; And the 5 Checks That Catch Them Before You Pay",
     description: "The BBB logged 81,925 home improvement fraud reports in 2024 with a $1,800 median loss. This post pairs each fence contractor red flag &mdash; full upfront payment, cash-only, homeowner-pulled permits &mdash; with the specific check that catches it.",
