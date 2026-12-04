@@ -15,6 +15,110 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "insulation-contractor-scam-signs",
+    title: "Attic Insulation Scams: 5 Warning Signs Including the Rebate Pitch That&apos;s Everywhere Right Now",
+    description: "Door-to-door crews use fake &quot;government rebate partner&quot; language and unverifiable R-value claims to sell $3,000&ndash;$6,000 replacements homeowners don&apos;t need. Here are the five warning signs, the FTC rule that makes inflated R-value claims illegal, and how to verify a license before any insulation work begins.",
+    date: "2026-12-04",
+    readTime: "6 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "What is the most common attic insulation scam?",
+        answer: "Door-to-door crews claiming your existing insulation has degraded below code R-values and needs full replacement &mdash; a claim they can&apos;t verify without actual testing equipment. The upsell typically runs $3,000&ndash;$6,000 for a replacement that isn&apos;t needed. Legitimate insulation performance testing requires a blower door test and thermal imaging, not a visual inspection from the attic hatch.",
+      },
+      {
+        question: "Is the government insulation rebate offer real?",
+        answer: "The underlying rebate programs are real &mdash; the IRA&apos;s HEAR program covers insulation up to $1,600 and the HOMES program covers up to $8,000 for qualifying projects. But there is no federal registry of &quot;authorized rebate contractors.&quot; Scammers use fake &quot;official partner&quot; language as a sales pressure tactic. Verify rebate eligibility directly with your state energy office before signing anything.",
+      },
+      {
+        question: "What is the FTC R-Value Rule?",
+        answer: "The FTC&apos;s R-Value Rule (16 CFR 460) requires insulation sellers to provide accurate R-value information and makes inflated claims a federal violation. The CPSC advises: if a contractor won&apos;t quote specific R-values per inch, don&apos;t work with them. A legitimate insulation quote specifies the insulation type, current R-value, target R-value, square footage, and whether old insulation is removed.",
+      },
+      {
+        question: "Can spray foam insulation affect your ability to sell or refinance your home?",
+        answer: "Improperly installed spray foam &mdash; particularly foam applied directly to roof rafters instead of the attic floor &mdash; can trap moisture, cause structural rot, and block inspectors from visually assessing the rafters. This is well-documented in the UK and an emerging issue in US mortgage appraisals. Removal costs $5,000&ndash;$15,000. Verify that any spray foam installer holds SPFA certification, not just a general contractor license.",
+      },
+    ],
+  },
+  {
+    slug: "generator-installation-scam-signs",
+    title: "Generator Installation Scam Warning Signs (Including One That Fools Careful Homeowners)",
+    description: "The transfer switch bait-and-switch passes every standard due-diligence check &mdash; here are the five warning signs to catch generator contractor fraud before you pay, including the two-license requirement most homeowners don&apos;t know about.",
+    date: "2026-12-04",
+    readTime: "6 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "What is the most common generator installation scam?",
+        answer: "Deposit fraud &mdash; a contractor collects 50&ndash;100% upfront, may pour a concrete pad to look legitimate, then disappears before the generator is installed. The Louisiana BBB documented a $12,700 case matching this pattern. Post-storm demand creates urgency that makes this pattern more common and harder to resist.",
+      },
+      {
+        question: "What is the transfer switch bait-and-switch?",
+        answer: "A contractor quotes an automatic transfer switch (ATS) in the contract &mdash; $1,800&ndash;$5,500 &mdash; but installs a cheaper manual interlock ($400&ndash;$900) on job day. The homeowner ends up with a switch that requires them to be home and manually activate the generator during every outage, rather than the hands-free ATS they paid for. Verify the specific transfer switch model number on the contract before signing.",
+      },
+      {
+        question: "Does a generator installer need to be licensed?",
+        answer: "Yes &mdash; and in most states, generator installation requires two licenses, not one. Electrical work (ATS wiring, panel connection) requires an electrical contractor license. Gas line work requires a plumbing or gas-fitter license. A contractor who holds only a general contractor license may be doing licensed-scope work outside their credentials.",
+      },
+      {
+        question: "What happens if a generator is installed without a permit?",
+        answer: "An unpermitted generator install may void homeowner&apos;s insurance coverage for related incidents, surfaces as a defect at home resale, and means no code inspection confirmed the electrical and gas connections are safe. Legitimate contractors pull permits themselves &mdash; if a contractor asks you to pull the permit, treat it as a red flag.",
+      },
+    ],
+  },
+  {
+    slug: "chimney-sweep-scam-signs",
+    title: "Chimney Sweep Scam Warning Signs (And How to Protect Yourself)",
+    description: "The $89 chimney cleaning offer is a loss leader to get inside your home. This guide covers how the bait-and-switch works, what a fake Level 2 inspection looks like, why the repair upsell is often unlicensed contracting, and how to verify a chimney contractor before any repair work starts.",
+    date: "2026-12-03",
+    readTime: "6 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "What is the most common chimney sweep scam?",
+        answer: "The $89 bait-and-switch is the most common pattern: a low cleaning price gets the sweep inside your home, where they claim to find structural damage requiring $5,000&ndash;$31,000 in repairs. The &quot;Level 2 inspection&quot; used to justify the quote is often a phone photo from the chimney opening rather than the NFPA 211 camera-cable scan that standard requires.",
+      },
+      {
+        question: "Does a chimney sweep need a license?",
+        answer: "Chimney cleaning is unregulated in most states &mdash; sweeps don&apos;t need a license just to clean a flue. But chimney repair work (relining, parging, structural masonry) typically requires a contractor license. When a sweep recommends and performs repair work without that license, they are operating as an unlicensed contractor.",
+      },
+      {
+        question: "How do I spot a fake chimney inspection?",
+        answer: "A legitimate Level 2 chimney inspection (NFPA 211) uses a camera-and-cable system to scan the full flue interior. A fraudulent inspection uses a phone camera from the top &mdash; or simply describes damage you can&apos;t see. If a sweep claims serious structural damage after a brief visit with no camera equipment, treat it as a red flag.",
+      },
+      {
+        question: "What is a fair price for chimney repair?",
+        answer: "Legitimate chimney repair &mdash; single-flue relining or standard masonry work &mdash; typically runs $1,800&ndash;$2,500 for most residential chimneys. Quotes in the $12,000&ndash;$20,000 range for a standard job are outliers. Get three written quotes and verify each contractor&apos;s license before agreeing to any repair work.",
+      },
+    ],
+  },
+  {
+    slug: "gutter-cleaning-scam-signs",
+    title: "Gutter Cleaning Scam Warning Signs (And How the Upsell Works)",
+    description: "Door-to-door gutter crews pitch cheap cleaning after storms, then find alleged fascia or roof damage requiring $800&ndash;$2,500 in unlicensed repairs. This guide covers how the bait-and-switch works, the insurance and license checks to run first, and what to do if you&apos;ve already been scammed.",
+    date: "2026-12-03",
+    readTime: "6 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "What is the most common gutter cleaning scam?",
+        answer: "The most common pattern is a door-to-door crew offering cheap cleaning ($75&ndash;$120) who then find alleged fascia, soffit, or roof damage requiring $800&ndash;$2,500 in repairs. The repair work is usually unlicensed contracting. According to the BBB, home improvement scams totaled 81,925 reports in 2024 with a median loss of $1,800.",
+      },
+      {
+        question: "Does a gutter cleaning company need to be licensed?",
+        answer: "Gutter cleaning is unregulated in most states and doesn&apos;t require a contractor license &mdash; Washington State&apos;s AG has confirmed this explicitly. However, gutter repair and installation do require a contractor license in most states. When a cleaning crew transitions into repair work without a license, that&apos;s unlicensed contracting.",
+      },
+      {
+        question: "How do I know if a gutter contractor is licensed?",
+        answer: "Ask for their contractor license number before agreeing to any repair work, then verify it on your state&apos;s contractor licensing database. A legitimate gutter repair contractor will have an active license with no disciplinary history. If they can&apos;t provide a number, the repair work they&apos;re offering is likely unlicensed.",
+      },
+      {
+        question: "What are the warning signs of a gutter cleaning scam?",
+        answer: "Key red flags: door-to-door solicitation especially after storms, cash-only or no-contract payment demands, same-day urgency pressure, a quote that jumps from cleaning into major repair, refusal to provide a written estimate, and inability to show a contractor license or certificate of insurance for any repair work proposed.",
+      },
+    ],
+  },
+  {
     slug: "water-heater-scam-signs",
     title: "Water Heater Contractor Scam Warning Signs: What to Watch For Before You Pay",
     description: "The most common water heater scam is recommending a full replacement when a repair would fix the problem. Here are the specific red flags that signal overcharging, unnecessary work, or a contractor who plans to disappear.",

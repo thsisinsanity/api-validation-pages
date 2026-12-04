@@ -1,0 +1,49 @@
+export default function Post() {
+  return (
+    <>
+      <p>Two things have made insulation fraud worse in the last two years: the surge in IRA-funded rebate programs (up to $8,000 available for qualifying projects) and door-to-door crews who know that most homeowners cannot verify R-values without specialized equipment. The result is a specific fraud playbook: claim the existing insulation has degraded below code, propose a full replacement, and use fake &quot;government rebate partner&quot; language to pressure a same-day decision.</p>
+      <p>The BBB logged a median loss of $1,800 across 81,925 home improvement fraud reports in 2024. Insulation scams are well-positioned to exceed that average because the rebate pitch inflates the perceived value of the job. Here is what to watch for before you agree to any insulation project.</p>
+
+      <h2>What is the most common attic insulation scam?</h2>
+      <p>The most common pattern: a door-to-door sales crew claims your existing insulation has degraded below current energy code R-values and needs full replacement. They cannot verify this claim on the spot, and neither can you &mdash; that is the exploit. BBB home improvement scams hit a median $1,800 loss in 2024 across 81,925 reports nationwide.</p>
+      <p>R-value degradation happens very slowly over decades. Blown-in fiberglass or cellulose insulation does not suddenly drop to &quot;critically low&quot; levels without a major event like water damage or pest infestation. A crew claiming urgent replacement need on a first door-to-door visit has no basis for that claim without actual testing.</p>
+      <p>The upsell structure is consistent: $400&ndash;$600 for &quot;air sealing&quot; to get a foot in the door, then $3,000&ndash;$6,000 for a full replacement that is not needed. Legitimate insulation performance testing requires a blower door test and thermal imaging camera to verify actual performance &mdash; not a visual inspection from the attic hatch.</p>
+      <p>If a crew shows up uninvited and claims your insulation is failing, ask what testing equipment they used to reach that conclusion. The answer will tell you everything. See also: <a href="/blog/contractor-deposit-how-much-to-pay">what a legitimate deposit structure looks like</a> before any work begins.</p>
+
+      <h2>What is the government insulation rebate scam?</h2>
+      <p>Scammers use the IRA&apos;s real rebate programs as a sales hook with fake &quot;official partner&quot; or &quot;government-authorized contractor&quot; language. The HEAR program covers insulation up to $1,600; the HOMES program covers up to $8,000 for qualifying whole-home efficiency projects. The rebate programs are real; the contractor&apos;s claimed authorization to administer them often is not.</p>
+      <p>There is no federal registry of &quot;authorized insulation rebate contractors.&quot; Any contractor who describes themselves as an &quot;official government rebate partner&quot; or uses language suggesting they have special federal authorization is making a claim that does not exist. That framing is designed to shortcut your skepticism by borrowing government credibility.</p>
+      <p>Legitimate rebate-eligible work requires a licensed contractor &mdash; in states with insulation licensing requirements, work by an unlicensed installer voids rebate eligibility. So the rebate pitch is doubly fraudulent when the contractor pitching it is not properly licensed.</p>
+      <p>How to verify: rebates are administered through state energy offices and participating utilities, not through individual contractors. Contact your state energy office directly to confirm whether the contractor and proposed project qualify before signing anything. <a href="/blog/insulation-contractor-license-requirements">Here is what licenses are actually required in your state</a>.</p>
+
+      <h2>What is the FTC R-Value Rule, and why does it matter?</h2>
+      <p>The FTC&apos;s R-Value Rule (16 CFR 460) requires insulation sellers to provide accurate R-value information and makes inflated R-value claims a federal violation. The Consumer Product Safety Commission stated directly: &quot;If a contractor won&apos;t deal with you in R-value language, don&apos;t deal with him.&quot; A contractor who cannot quote specific R-values per inch is quoting blind.</p>
+      <p>Green Building Advisor documented a specific Illinois contractor sending deceptive marketing letters claiming that low-density spray foam outperforms high-R-value alternatives &mdash; a direct FTC violation. This is not an edge case. R-value inflation is built into how some insulation contractors present their product.</p>
+      <p>Spray foam has two types with meaningfully different R-values: open-cell foam runs approximately R-3.5 to R-4 per inch; closed-cell foam runs approximately R-6 to R-7 per inch. A contractor who quotes &quot;spray foam&quot; without specifying which type is quoting incomparably &mdash; either to obscure a price gap or to substitute a lower-performing product.</p>
+      <p>A legitimate insulation quote specifies the insulation type, current R-value, target R-value, square footage covered, whether old insulation is removed or covered, and air sealing scope. <a href="/blog/attic-insulation-bid-comparison-guide">Here is what a complete insulation quote should include</a> and how to compare bids that look similar on the surface.</p>
+
+      <h2>What is the spray foam insulation mortgage risk?</h2>
+      <p>Improper spray foam installation in attic rafters can make a home difficult to insure and, in documented cases, un-mortgageable &mdash; because foam-covered rafters block structural inspection, and removal is expensive ($5,000&ndash;$15,000). The same risk applies in the US when spray foam is incorrectly applied to roof rafters instead of the attic floor.</p>
+      <p>The specific problem: spray foam applied directly to roof rafters (instead of the attic floor) traps moisture between the foam and the wood, causes rot, and blocks visual inspection of structural members. When a home inspector or mortgage appraiser cannot assess the roof structure, the loan can be flagged or denied.</p>
+      <p>This is well-documented in the UK market, where it became widespread enough that lenders began refusing to mortgage foam-insulated homes. The same dynamics are emerging in US appraisals. Some lenders are starting to flag improper spray foam installations explicitly.</p>
+      <p>Legitimate spray foam installers hold SPFA (Spray Polyurethane Foam Alliance) certification, which is a separate credential from state licensing. A contractor who is licensed as a GC but lacks SPFA certification is not qualified for spray foam work. This is the scam consequence that takes years to surface &mdash; homeowners do not discover the problem until they try to sell or refinance.</p>
+
+      <h2>What are the red flags of an insulation contractor scam?</h2>
+      <p>The five red flags: door-to-door solicitation with an urgent R-value claim, &quot;government rebate partner&quot; language without documentation, a quote that does not specify R-values per inch or insulation type, full upfront payment demand, and cash-only terms. Any contractor who cannot quote specific R-values per inch is quoting without the information a legitimate job requires.</p>
+      <ul>
+        <li><strong>Unsolicited door knock with an &quot;urgent&quot; R-value problem.</strong> R-value degradation does not create emergencies. Urgency is a sales pressure tactic.</li>
+        <li><strong>&quot;Government rebate authorized contractor&quot; claim with no documentation.</strong> No such federal designation exists. Ask for documentation &mdash; it will not exist.</li>
+        <li><strong>Quote that does not specify insulation type, R-value, and current/target specs.</strong> Any quote that says &quot;blown-in insulation&quot; or &quot;spray foam&quot; without these line items is incomplete and incomparable.</li>
+        <li><strong>Full upfront payment before material delivery.</strong> Legitimate installers require a deposit, not full payment before the first bag of insulation arrives.</li>
+        <li><strong>Cash-only or Venmo payment pressure.</strong> No paper trail means no dispute recourse.</li>
+      </ul>
+      <p>Same-day urgency pressure &mdash; &quot;this price is only available today&quot; &mdash; is almost always a manipulation tactic. Any legitimate contractor will give you time to verify their license and get a second quote.</p>
+
+      <h2>How do you verify an insulation contractor before signing?</h2>
+      <p>Verify five things: license status and classification (about 30 states require a specialty insulation license &mdash; California C-2, Arizona C-40), SPFA certification for any spray foam work, disciplinary history for prior complaints, BBB rating, and verified customer reviews. For rebate-eligible work, confirm eligibility directly with your state energy office before signing anything.</p>
+      <p>CheckLicensed checks license status, classification, disciplinary history, BBB rating, and customer reviews in one search &mdash; including whether the contractor&apos;s license classification actually covers specialty insulation work in your state. For spray foam specifically, SPFA certification is a separate credential from state licensing. Ask for it and verify it at sprayfoam.org.</p>
+      <p><a href="/blog/insulation-contractor-license-requirements">Here is the full breakdown of which states require specialty insulation licenses</a> and what classification to look for in your state.</p>
+      <p>Before agreeing to any insulation project, compare your bids at <a href="/compare-bids">/compare-bids</a> to flag scope gaps and normalize R-value specs, then verify the contractor&apos;s license and disciplinary history at CheckLicensed.com.</p>
+    </>
+  );
+}
