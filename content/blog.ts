@@ -15,6 +15,58 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "stump-removal-bid-comparison-guide",
+    title: "How to Compare Stump Grinding Bids (The Three-Pricing-Model Problem)",
+    description: "Per-inch, flat-fee, and hourly stump grinding bids for the same stump produce incomparable numbers. Learn the four scope questions that make any bid comparable, plus the ISA certification trap that catches homeowners every year.",
+    date: "2026-12-05",
+    readTime: "7 min read",
+    category: "Trade Guides",
+    faqs: [
+      {
+        question: "How much does stump grinding cost?",
+        answer: "Stump grinding for a single residential stump (12&ndash;24 inches in diameter) typically runs $150&ndash;$400. Pricing models vary: per-inch pricing runs $2&ndash;$5 per inch of diameter, flat fees average $150&ndash;$300 for a typical stump, and hourly rates run $75&ndash;$150. These models produce very different numbers for the same stump &mdash; always confirm diameter, grinding depth, and debris disposal before comparing bids.",
+      },
+      {
+        question: "Is stump grinding the same as stump removal?",
+        answer: "No. Stump grinding cuts the stump down 6&ndash;18 inches below grade using a rotating cutting wheel; the roots remain underground and decompose over time. Stump removal digs out the entire root system, which is more disruptive and expensive. Most residential jobs are grinding, not full removal &mdash; confirm which service is included in any bid you receive.",
+      },
+      {
+        question: "Does a stump grinding contractor need to be licensed?",
+        answer: "Stump grinding typically falls under tree service, landscaping, or general contractor licensing depending on the state. Oregon requires an LCB or CCB license. Maryland&apos;s DNR has warned about unlicensed operators displaying fake license numbers. An ISA Certified Arborist credential is not a contractor license &mdash; it is a knowledge certification and does not authorize contracting work or provide insurance coverage.",
+      },
+      {
+        question: "What should I ask a stump grinding contractor before getting a quote?",
+        answer: "Ask four questions: (1) What is the grinding depth in inches below grade? (2) Are surface roots included in the base price or billed separately? (3) Who is responsible for hauling the wood chips and grindings? (4) How will you measure the stump diameter &mdash; at ground level or at the original base? Getting written answers to all four makes bids from different contractors directly comparable.",
+      },
+    ],
+  },
+  {
+    slug: "pressure-washing-bid-comparison-guide",
+    title: "How to Compare Pressure Washing Bids (Without Getting Burned by Method Mismatch)",
+    description: "Learn why pressure washing, soft washing, and power washing bids aren&apos;t comparable without asking three key questions — plus how to verify contractor credentials before any surface gets damaged.",
+    date: "2026-12-05",
+    readTime: "7 min read",
+    category: "Trade Guides",
+    faqs: [
+      {
+        question: "How much does pressure washing cost per square foot?",
+        answer: "Pressure washing typically costs $0.10&ndash;$0.80 per square foot depending on surface type, method, and location. Driveway cleaning runs $80&ndash;$220, house exterior $250&ndash;$600, and deck cleaning $100&ndash;$350. These ranges vary significantly based on whether the contractor uses pressure washing, soft washing, or a hybrid method.",
+      },
+      {
+        question: "What is the difference between pressure washing and soft washing?",
+        answer: "Pressure washing uses high-force water (1,000&ndash;4,000 PSI) to remove dirt mechanically. Soft washing uses low pressure (under 500 PSI) with cleaning chemicals &mdash; the solution does the cleaning, not the force. Soft washing is the correct method for vinyl siding, stucco, and roofs. High-pressure washing on these surfaces can strip paint, damage siding, or void warranties.",
+      },
+      {
+        question: "Do pressure washing contractors need to be licensed?",
+        answer: "Most states don&apos;t require a dedicated pressure washing license. However, in states like California and Arizona, jobs over a certain dollar threshold require a general contractor license. In states with no license requirement, verifying the contractor&apos;s liability insurance, BBB standing, and disciplinary history becomes especially important &mdash; there is no state agency to pursue if unlicensed work causes damage.",
+      },
+      {
+        question: "What are red flags in a pressure washing bid?",
+        answer: "Red flags include: no method specified in the quote, refusal to state the PSI they&apos;ll use on each surface, door-to-door solicitation after a storm, full upfront payment required, and no written scope. Any bid without a written scope sheet cannot be held to a standard if surface damage occurs.",
+      },
+    ],
+  },
+  {
     slug: "insulation-contractor-scam-signs",
     title: "Attic Insulation Scams: 5 Warning Signs Including the Rebate Pitch That&apos;s Everywhere Right Now",
     description: "Door-to-door crews use fake &quot;government rebate partner&quot; language and unverifiable R-value claims to sell $3,000&ndash;$6,000 replacements homeowners don&apos;t need. Here are the five warning signs, the FTC rule that makes inflated R-value claims illegal, and how to verify a license before any insulation work begins.",
