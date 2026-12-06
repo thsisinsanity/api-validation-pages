@@ -15,6 +15,58 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "land-clearing-bid-comparison-guide",
+    title: "Land Clearing Bid Comparison Guide: How to Compare Quotes and Avoid Hidden Costs",
+    description: "Land clearing bids hide major scope differences in stump treatment, debris disposal, and grading. Learn what every bid must include, how to get apples-to-apples quotes, and how to verify contractor licensing before you sign.",
+    date: "2026-12-06",
+    readTime: "10 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "How much does it cost to clear land per acre?",
+        answer: "Land clearing costs $733 to $2,333 per acre for light coverage and $3,395 to $6,155 per acre for heavy forest (LawnStarter). The national average is around $3,778 (HomeAdvisor). Stump removal is usually priced separately at $150 to $500 per stump. Forestry mulching runs $400 to $600 per acre and leaves mulched debris in place rather than hauling it away.",
+      },
+      {
+        question: "Is stump removal included in land clearing?",
+        answer: "Not automatically. Stump removal or grinding is a separate scope item that must be explicitly stated in the bid. Some bids include grinding to a specified depth; others quote only above-ground clearing. Always ask explicitly and get the answer in writing. At $150 to $500 per stump, an omission on a 10-stump lot can add $3,000 or more to your final cost.",
+      },
+      {
+        question: "Do land clearing contractors need to be licensed?",
+        answer: "In most states, yes. California requires a C-12, C-27, or C-49 license depending on scope. Virginia requires state contractor licensing for land-disturbing work. Most states require a general contractor license for projects over $1,000 to $2,500 in combined labor and materials. A local business license is not the same as a state contractor license. California's CSLB cited more than 1,600 unlicensed operators in a single fiscal year.",
+      },
+      {
+        question: "What permits are required for land clearing?",
+        answer: "Most jurisdictions require a land disturbance permit for clearing above a minimum disturbed area, typically one-quarter to one acre. Burn permits are required separately if debris is burned on-site. The contractor should pull permits before work begins. If a contractor says no permit is needed, verify with your local building or environmental department — the homeowner is liable if required permits are skipped.",
+      },
+    ],
+  },
+  {
+    slug: "irrigation-system-bid-comparison-guide",
+    title: "Irrigation System Bid Comparison Guide: What to Compare, Ask, and Verify",
+    description: "Irrigation quotes look identical on the surface but hide major scope differences in backflow preventers, controller brands, zone count, and permits. Learn how to compare bids line by line and verify contractor licensing before you sign.",
+    date: "2026-12-06",
+    readTime: "10 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "How much does it cost to install a sprinkler system?",
+        answer: "Residential sprinkler system installation typically costs $1,637 to $3,595 for a small to mid-size lawn (Angi). Larger properties or premium equipment can reach $4,000 to $7,000 (Fixr). Expect $500 to $1,000 per zone, or $0.88 to $1.65 per square foot (LawnLove). Getting three or more quotes saves homeowners an average of 15 percent.",
+      },
+      {
+        question: "What should a sprinkler system bid include?",
+        answer: "A complete bid itemizes: number of zones, head type per zone, equipment brand and model numbers, controller type, backflow preventer, pipe material and trench depth, permit fees, cleanup and sod repair, and warranty terms. Any bid quoting a single lump sum without these items cannot be properly compared to other bids you receive.",
+      },
+      {
+        question: "Do irrigation contractors need to be licensed?",
+        answer: "It depends on the state. Texas requires a TCEQ-licensed irrigator. Connecticut classifies irrigation as plumbing and requires a J-3 license. New Jersey requires a landscape irrigation contractor certification. Florida has a voluntary state license. In most other states a general contractor license is required above $1,000 to $2,500 in combined labor and materials. A local business license is not a substitute for a state contractor license.",
+      },
+      {
+        question: "What is a backflow preventer and do I need one?",
+        answer: "A backflow preventer stops contaminated irrigation water from flowing back into your drinking water supply. Most municipal water codes require one on any irrigation system. Unlicensed contractors frequently skip it to lower their bid, which creates a code violation and can void homeowner insurance coverage for water damage claims connected to the system.",
+      },
+    ],
+  },
+  {
     slug: "stump-removal-bid-comparison-guide",
     title: "How to Compare Stump Grinding Bids (The Three-Pricing-Model Problem)",
     description: "Per-inch, flat-fee, and hourly stump grinding bids for the same stump produce incomparable numbers. Learn the four scope questions that make any bid comparable, plus the ISA certification trap that catches homeowners every year.",
