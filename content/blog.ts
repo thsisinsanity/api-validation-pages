@@ -15,6 +15,58 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "hardwood-floor-installation-bid-comparison-guide",
+    title: "Why Hardwood Floor Installation Quotes Vary by $4,000+ (And Why Running a License Check First Protects More Than Your Money)",
+    description: "How to normalize hardwood floor installation bids, what every quote must include, and why an unlicensed installer can void your floor manufacturer's warranty.",
+    date: "2026-12-07",
+    readTime: "7 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why do hardwood floor installation quotes vary so much?",
+        answer: "Three variables drive most quote variation: material grade and species, installation method (nail-down vs. glue-down vs. floating), and subfloor prep. Subfloor work alone can add $1,000–$5,000 that many first-pass bids exclude. Until those three variables are matched across bids, comparing prices tells you nothing useful.",
+      },
+      {
+        question: "Can an unlicensed flooring contractor void my warranty?",
+        answer: "Yes. Most hardwood floor manufacturer warranties require installation in strict accordance with the manufacturer's written guidelines. Manufacturers including Mohawk explicitly exclude damage from improper installation. If you file a warranty claim and cannot prove the installer followed those guidelines, the claim can be denied. Because flooring pulls no permit in most jurisdictions, there is no inspector to verify the work — a license check is the only oversight you get.",
+      },
+      {
+        question: "What is a normal waste factor for hardwood floor installation?",
+        answer: "Ten percent is the industry standard for straight-lay installation. Fifteen percent is acceptable for diagonal or herringbone patterns. Any bid quoting 20% or higher is ordering excess material at your expense. Ask every contractor to state the waste factor in writing — it should appear explicitly on the contract.",
+      },
+      {
+        question: "What should a hardwood floor installation quote include?",
+        answer: "A complete bid should specify: material (species, grade, finish type), installation method, subfloor conditions assumed, waste factor, old floor removal, underlayment, transition strips, furniture moving policy, acclimation period, finishing details for unfinished wood, stair pricing, and a final walkthrough process. Any bid missing these items is an incomplete scope and an unreliable price.",
+      },
+    ],
+  },
+  {
+    slug: "septic-system-installation-bid-comparison-guide",
+    title: "Why Septic Installation Bids Vary by $8,000+ (And the Check You Must Run Before Comparing Any of Them)",
+    description: "How to normalize septic installation quotes, what every bid must include, and why a plumber's license alone doesn't qualify a contractor for septic work.",
+    date: "2026-12-07",
+    readTime: "7 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are septic system installation quotes so different?",
+        answer: "Septic bids vary by thousands of dollars because contractors include completely different scopes of work. One bid may include the soil perc test, permit fees, and site restoration; another excludes all three. The price gap is usually a scope gap, not a contractor quality gap. Normalize scope before comparing any prices.",
+      },
+      {
+        question: "Is a plumber licensed to install a septic system?",
+        answer: "Usually no. A standard plumbing license covers in-home water and drain lines, not onsite wastewater systems. Septic installation requires a separate state classification — typically an OWTS credential or a septic contractor designation — plus, in most jurisdictions, county health department registration on top of the state license.",
+      },
+      {
+        question: "What should a septic installation bid include?",
+        answer: "A complete septic bid should itemize: soil perc test, system design plan, permit fees, excavation and grading, tank (material and gallon capacity), drainfield (linear feet and pipe spec), all hardware components, electrical for pump systems, final inspection fee, as-built drawings, site restoration, and a milestone-based payment schedule. Any bid missing these items is an incomplete scope.",
+      },
+      {
+        question: "How many quotes should I get for a septic system?",
+        answer: "Get at least three quotes, but only from contractors with verified licenses and health department registration. Three quotes let you spot the outlier. Getting more than four rarely adds value and can delay a project with seasonal or jurisdictional timing constraints for perc tests and permit approvals.",
+      },
+    ],
+  },
+  {
     slug: "land-clearing-bid-comparison-guide",
     title: "Land Clearing Bid Comparison Guide: How to Compare Quotes and Avoid Hidden Costs",
     description: "Land clearing bids hide major scope differences in stump treatment, debris disposal, and grading. Learn what every bid must include, how to get apples-to-apples quotes, and how to verify contractor licensing before you sign.",
