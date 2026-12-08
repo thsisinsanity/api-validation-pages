@@ -15,6 +15,58 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "well-pump-replacement-bid-comparison-guide",
+    title: "Well Pump Replacement Quotes: The Four Scope Items That Make Two Bids Incomparable",
+    description: "Two well pump bids for the same job can differ by $1,500–$2,500. Learn the four scope variables that explain the gap, why a plumbing license often isn’t enough, and what to verify before accepting any quote.",
+    date: "2026-12-08",
+    readTime: "6 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why do well pump replacement quotes vary so much?",
+        answer: "Well pump quotes differ because contractors bundle different scopes under the same job name. The four biggest variables are pump model and horsepower, whether pressure tank replacement is included, whether the drop pipe is replaced, and what electrical work is priced in. A bid that excludes the pressure tank alone can look $900–$2,500 cheaper than a complete bid — not because the contractor is cheaper, but because they are quoting less work.",
+      },
+      {
+        question: "Can a plumber replace a well pump?",
+        answer: "Not in every state. A standard plumbing license covers in-home water and drain lines, not water well systems. New Hampshire, New Jersey, Minnesota, North Carolina, and Arkansas require a separate pump installer or well contractor credential. In other states a plumbing license may be sufficient. Always verify the contractor’s specific license type and confirm it covers well work before hiring.",
+      },
+      {
+        question: "Should I replace the pressure tank when I replace the well pump?",
+        answer: "Usually yes. Pressure tanks last about 15 years; well pumps last 10–15 years. If you are replacing the pump, the tank is likely near end of life. Replacing both together saves the full labor cost of a second service visit, which runs $200–$500 by itself. Ask every contractor for a written assessment of your pressure tank before accepting a pump-only bid.",
+      },
+      {
+        question: "How much does well pump replacement cost?",
+        answer: "Well pump replacement costs $975–$2,824 total, with a national average around $1,785–$1,897 (HomeAdvisor). Submersible pump replacement runs $1,200–$2,500 depending on depth and pump size. Adding pressure tank replacement brings the combined total to $2,500–$5,000. Quotes at the low end of that range may exclude the pressure tank, drop pipe inspection, or electrical work — confirm scope before comparing prices.",
+      },
+    ],
+  },
+  {
+    slug: "masonry-bid-comparison-guide",
+    title: "Why Masonry Bids Vary by 2x for Identical Work (And the Three Scope Questions That Fix That)",
+    description: "Checkbook.org found quotes ranging from $5,600 to $10,890 for identical masonry work. Learn the three scope variables behind that gap, what every bid must specify, and how to verify contractor licensing before you sign.",
+    date: "2026-12-08",
+    readTime: "6 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why do masonry bids vary so much for the same job?",
+        answer: "Masonry bids differ primarily because contractors quote different scope under the same project name. The three biggest scope variables are mortar type (Type S vs. Type N), tuckpointing depth (industry standard is 3/4 inch; cheaper bids often grind only 1/4 inch), and whether demo and haul are included. Normalize these three items and the apparent 2x price spread typically collapses to 15–20%.",
+      },
+      {
+        question: "Does a masonry contractor need a license?",
+        answer: "In most states, yes. California requires a C-29 Masonry specialty license; Nevada requires a C-18. In most other states, masonry work above the state’s dollar threshold (typically $500–$2,500 in combined labor and materials) requires a general contractor license. A local business license is not a substitute. Always verify the contractor’s license classification covers masonry work, not just general contracting.",
+      },
+      {
+        question: "What is the difference between Type S and Type N mortar?",
+        answer: "Type S mortar has higher compressive strength (1,800 psi) and is required for all exterior and below-grade masonry, including foundations and retaining walls. Type N mortar (750 psi) is appropriate only for above-grade, non-load-bearing interior or exterior applications. A bid specifying Type N on an exterior load-bearing wall is not equivalent to a bid specifying Type S — it is a weaker product that will fail faster.",
+      },
+      {
+        question: "What permits are required for masonry work?",
+        answer: "Structural masonry — new walls, block foundations, retaining walls over approximately four feet, and chimneys — requires a building permit in most jurisdictions. Cosmetic repointing or tuckpointing on an existing wall typically does not. The contractor should pull the permit; if they ask you to pull it yourself, that is a warning sign they may not be properly licensed.",
+      },
+    ],
+  },
+  {
     slug: "hardwood-floor-installation-bid-comparison-guide",
     title: "Why Hardwood Floor Installation Quotes Vary by $4,000+ (And Why Running a License Check First Protects More Than Your Money)",
     description: "How to normalize hardwood floor installation bids, what every quote must include, and why an unlicensed installer can void your floor manufacturer's warranty.",
