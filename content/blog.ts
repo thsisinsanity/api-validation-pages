@@ -15,6 +15,58 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "shower-remodel-bid-comparison-guide",
+    title: "Shower Remodel Quotes: The Four Scope Decisions That Explain a $14,000 Price Spread",
+    description: "Shower remodel quotes span $1,000–$15,000 — learn the four scope decisions (system type, waterproofing, drain location, glass enclosure) that make bids incomparable and how to standardize them before signing.",
+    date: "2026-12-09",
+    readTime: "5 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why do shower remodel quotes vary so much?",
+        answer: "Shower quotes span $1,000–$15,000 because four scope decisions have dramatically different cost points. Shower system type: prefab acrylic insert costs $900–$3,500 installed, full custom tile runs $3,500–$8,000. Waterproofing: membrane systems add $1,500–$2,000 and are often omitted from low bids. Drain relocation adds $1,500–$3,000 if needed. Glass enclosure spans $50 (curtain rod) to $2,500 (frameless glass).",
+      },
+      {
+        question: "Is waterproofing included in a shower remodel quote?",
+        answer: "Not always. Omitting waterproofing is the most common reason low shower bids fail within two to five years. Proper membrane waterproofing adds $1,500–$2,000. Without it, water infiltrates cement board through grout cracks, causing mold. Mold remediation behind failed tile costs $1,100–$3,400. Always ask each contractor what waterproofing system they use and confirm it is included in the price.",
+      },
+      {
+        question: "Do I need a permit to remodel a shower?",
+        answer: "Yes, in most jurisdictions, if any plumbing is changed — including replacing a valve or relocating a drain. Permits typically cost $150–$1,200. A contractor who says a permit is not required for a shower remodel involving plumbing work is a red flag. Unpermitted work can void homeowners insurance and must be disclosed when you sell.",
+      },
+      {
+        question: "What licenses should a shower remodel contractor have?",
+        answer: "The lead contractor needs an active general contractor or remodeling license. Any plumbing work must be done by a licensed plumber. In California, tile installation exceeding $500 in labor and materials requires a C-54 specialty tile contractor license. Verify license status, complaint history, and BBB rating before signing a contract.",
+      },
+    ],
+  },
+  {
+    slug: "tankless-water-heater-bid-comparison-guide",
+    title: "Tankless Water Heater Quotes: The Four Scope Items That Make Two Bids Incomparable",
+    description: "Two tankless water heater quotes can differ by $4,000 or more — learn the four scope items (gas line, venting type, flow rate, and electrical work) that make bids incomparable until you know what to ask.",
+    date: "2026-12-09",
+    readTime: "5 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are tankless water heater installation quotes so different?",
+        answer: "Tankless quotes vary because the installation scope differs significantly from house to house. The four variables that drive cost differences are gas line size (may need upgrade from 1/2\" to 3/4\"), venting type (condensing vs non-condensing changes materials entirely), unit flow rate (GPM capacity quoted differs by contractor), and electrical panel work (new circuits or panel upgrades). A quote that looks $4,000 cheaper may simply exclude these scope items.",
+      },
+      {
+        question: "Does a tankless water heater require a new gas line?",
+        answer: "Often yes. Most tankless gas units require a 3/4\" gas supply line because they draw 150,000–199,000 BTU/hr — roughly four to six times the demand of a standard tank heater. If your home has 1/2\" supply pipe, upgrading typically adds $500–$2,500 depending on run length. Ask each contractor whether gas line work is included and what run length they are pricing.",
+      },
+      {
+        question: "What licenses does a tankless water heater installer need?",
+        answer: "At minimum, the installer needs an active plumbing license. In Massachusetts, New Hampshire, Maine, Colorado, and New Mexico, a separate gas fitter license is also required. For electric tankless installations, a licensed electrician must handle the circuit and panel work. Verify license status and disciplinary history before signing any contract.",
+      },
+      {
+        question: "Is a permit required for tankless water heater installation?",
+        answer: "Yes, in almost all jurisdictions. A permit is required whenever gas lines or plumbing are altered. Permits cost $150–$500 and require an inspection. Unpermitted work voids your homeowners insurance for water damage claims and must be disclosed when you sell the home.",
+      },
+    ],
+  },
+  {
     slug: "well-pump-replacement-bid-comparison-guide",
     title: "Well Pump Replacement Quotes: The Four Scope Items That Make Two Bids Incomparable",
     description: "Two well pump bids for the same job can differ by $1,500–$2,500. Learn the four scope variables that explain the gap, why a plumbing license often isn’t enough, and what to verify before accepting any quote.",
