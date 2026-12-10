@@ -15,6 +15,58 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "garage-floor-epoxy-bid-comparison-guide",
+    title: "Garage Floor Epoxy Bids: Why They Vary So Much and How to Compare Them",
+    description: "Garage floor epoxy bids range from $900 to $3,200 for the same garage because prep work and product quality differ dramatically. Learn what every bid must include, what red flags to avoid, and how to compare quotes on equal footing.",
+    date: "2026-12-10",
+    readTime: "6 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are garage floor epoxy bids so different?",
+        answer: "Epoxy bids vary because prep work, product quality, and job scope differ between contractors. Floor grinding, crack repair, moisture testing, and stain removal can swing the price by $500–$1,000 on a standard two-car garage. A bid that skips thorough prep is cheaper and significantly less durable.",
+      },
+      {
+        question: "What is a fair price for garage floor epoxy in 2026?",
+        answer: "The national average for professionally installed garage floor epoxy runs about $2,370 for a two-car garage (Thumbtack 2026), with most jobs between $1,703 and $3,280. Per-square-foot rates range from $4 to $12 depending on product type and prep requirements.",
+      },
+      {
+        question: "What red flags should I look for in a garage floor epoxy bid?",
+        answer: "Red flags include no mention of moisture testing, bids with no itemized scope, unusually long warranties from unknown companies, and large upfront cash payments. A bid under $2.50 per square foot for a two-car garage likely reflects minimal prep or a low-quality water-based product.",
+      },
+      {
+        question: "Does a garage floor epoxy contractor need to be licensed?",
+        answer: "Requirements vary by state. In California, epoxy floor work falls under the C-33 painting and decorating license, verifiable at cslb.ca.gov. In many states, flooring or concrete coating work requires a contractor's license above certain project dollar thresholds. Always verify the contractor's license before signing.",
+      },
+    ],
+  },
+  {
+    slug: "fireplace-installation-bid-comparison-guide",
+    title: "Fireplace Installation Bids: Why They Differ and How to Compare Them",
+    description: "Fireplace installation bids span $1,000–$5,000+ for the same job because chimney work, gas connections, surround materials, and permits are included in some bids and excluded in others. Learn what every bid must itemize and how to spot the low bid that is hiding costs.",
+    date: "2026-12-10",
+    readTime: "6 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are fireplace installation bids so different?",
+        answer: "Fireplace bids vary because one quote may include a new chimney liner, gas line extension, and permits while another prices only the insert and basic venting. Adding 10–20 extra feet of vent alone can add $500–$3,000. Without reading each bid line by line, you're comparing incompatible numbers.",
+      },
+      {
+        question: "What is a fair price for fireplace installation in 2026?",
+        answer: "The national average for fireplace installation is about $2,500 (Fixr 2026), with most jobs between $1,000 and $5,000. Gas fireplace inserts average closer to $3,000–$4,000 when gas line work is included. A chimney liner alone averages about $2,500 extra, per Bob Vila.",
+      },
+      {
+        question: "What red flags should I look for in a fireplace installation bid?",
+        answer: "Red flags include no itemized breakdown, missing permit line items, contractors without NFI (National Fireplace Institute) certification, no mention of a chimney inspection, and unusually low totals with no explanation. Any bid that can't show its math line by line is hiding something.",
+      },
+      {
+        question: "Does a fireplace installer need to be licensed?",
+        answer: "Yes. Gas line work requires a licensed plumber or gas fitter; electrical connections require a licensed electrician. The installation contractor also typically needs a general contractor or specialty license. Verify each license through your state board before signing — the license classification matters, not just status.",
+      },
+    ],
+  },
+  {
     slug: "shower-remodel-bid-comparison-guide",
     title: "Shower Remodel Quotes: The Four Scope Decisions That Explain a $14,000 Price Spread",
     description: "Shower remodel quotes span $1,000–$15,000 — learn the four scope decisions (system type, waterproofing, drain location, glass enclosure) that make bids incomparable and how to standardize them before signing.",
