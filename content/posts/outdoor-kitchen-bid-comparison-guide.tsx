@@ -5,7 +5,7 @@ export default function Post() {
       <p>The answer is that they&apos;re probably not quoting the same thing &mdash; and that gap isn&apos;t a red flag on its own. Outdoor kitchens involve multiple trades and dozens of scope decisions that rarely get spelled out the same way twice. Learning to compare bids on equal footing will save you from both overpaying and from low-bid surprises mid-project.</p>
 
       <h2>How much does an outdoor kitchen typically cost?</h2>
-      <p>Most outdoor kitchens run between $5,060 and $17,280, with a national average around $13,180 according to industry cost data. Custom builds with premium appliances, full enclosures, or elaborate stonework can reach $50,000 or more. Labor typically accounts for 30&ndash;50% of the total.</p>
+      <p>Most outdoor kitchens run between $5,060 and $17,280, with a national average around $13,180 according to Angi&apos;s national cost survey data. Custom builds with premium appliances, full enclosures, or elaborate stonework can reach $50,000 or more. Labor typically accounts for 30&ndash;50% of the total.</p>
       <p>That spread is wide because &ldquo;outdoor kitchen&rdquo; describes a range from a simple built-in grill station to a fully plumbed, gas-connected, covered outdoor room. A contractor quoting at the low end isn&apos;t necessarily cutting corners &mdash; they may just be scoping fewer features.</p>
 
       <h2>Why are outdoor kitchen bids so different from each other?</h2>

@@ -17,7 +17,7 @@ export const posts: BlogPost[] = [
   {
     slug: "home-security-system-bid-comparison-guide",
     title: "Home Security System Bids: Why Quotes Vary and What to Actually Compare",
-    description: "Home security bids range from $300 to $1,800 for the same house because the industry uses three different business models. Learn how to compare installation quotes, spot contract traps, and verify your installer before signing.",
+    description: "Home security installation bids range from $299 to $1,200+ for the same house because companies use three different pricing models. Learn how to compare quotes, calculate total 36-month cost, spot contract traps, and verify your installer before signing.",
     date: "2026-12-11",
     readTime: "6 min read",
     category: "Homeowner Guides",
