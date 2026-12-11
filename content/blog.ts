@@ -15,6 +15,58 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "home-security-system-bid-comparison-guide",
+    title: "Home Security System Bids: Why Quotes Vary and What to Actually Compare",
+    description: "Home security bids range from $300 to $1,800 for the same house because the industry uses three different business models. Learn how to compare installation quotes, spot contract traps, and verify your installer before signing.",
+    date: "2026-12-11",
+    readTime: "6 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are home security installation bids so different?",
+        answer: "Home security bids vary because companies use fundamentally different models: buy-the-equipment upfront, lease-with-free-install, or bundle-into-monitoring. A $300 quote and a $1,800 quote can have the same real 3-year cost once monitoring contracts are factored in. Compare total cost over 36 months, not just installation day.",
+      },
+      {
+        question: "Do home security installers need to be licensed?",
+        answer: "Yes, in most states. Many states require a dedicated alarm contractor license. California requires a Bureau of Security and Investigative Services (BSIS) license. New York requires a state alarm installer license. Hard-wired systems typically require a licensed electrician for any in-wall work. Ask for a license number before signing.",
+      },
+      {
+        question: "What is the monitoring contract trap in security bids?",
+        answer: "Free installation offers almost always come with 24-60 month monitoring contracts and early termination fees of $500-$1,500. A 36-month contract at $34.99/month costs $1,260 in monitoring alone. Calculate total 3-year cost for every bid before comparing prices.",
+      },
+      {
+        question: "What should a home security installation bid include?",
+        answer: "Every bid should itemize equipment by name and quantity, installation labor separately, monitoring plan cost and contract length, equipment ownership terms, and whether permits are included. Any bid that doesn't specify equipment ownership or early termination fees is incomplete.",
+      },
+    ],
+  },
+  {
+    slug: "outdoor-kitchen-bid-comparison-guide",
+    title: "Outdoor Kitchen Bids: Why They’re So Different and How to Compare Them",
+    description: "Outdoor kitchen bids for the same backyard can range from $8,000 to $22,000 because contractors scope utilities, permits, and structure differently. Learn what every bid must include and how to compare quotes on equal footing.",
+    date: "2026-12-11",
+    readTime: "7 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are outdoor kitchen bids so far apart?",
+        answer: "Outdoor kitchen bids vary because contractors scope utilities, structure, and permits differently. One quote may include a new gas line while another assumes you already have one. Labor makes up 30-50% of total cost, and regional rates swing dramatically. The gap between bids is almost always a scope difference, not a quality difference.",
+      },
+      {
+        question: "What should every outdoor kitchen bid include?",
+        answer: "Every bid should itemize the base structure (prefab or masonry), countertop material and thickness, appliance brands and specs, gas line rough-in, electrical rough-in, plumbing stub-out if applicable, permits, and whether a new concrete pad is included. Any bid missing these line items will generate change orders after work starts.",
+      },
+      {
+        question: "Which contractors need a license for an outdoor kitchen?",
+        answer: "Multiple trades are involved: the GC needs a state contractor license, gas work needs a licensed plumber or gas fitter, and electrical connections need a licensed electrician. If a contractor is handling all trades in-house, verify that each sub has the right credentials. Unlicensed gas or electrical work won't pass inspection and voids homeowner's insurance.",
+      },
+      {
+        question: "How many bids should I get for an outdoor kitchen?",
+        answer: "Get three to four bids for a project this size. Fewer than three gives you insufficient data to judge fair pricing. More than four wastes contractors' time. Make sure all bids scope the same items before comparing bottom-line prices - use a line-item comparison to identify what each bid includes and excludes.",
+      },
+    ],
+  },
+  {
     slug: "garage-floor-epoxy-bid-comparison-guide",
     title: "Garage Floor Epoxy Bids: Why They Vary So Much and How to Compare Them",
     description: "Garage floor epoxy bids range from $900 to $3,200 for the same garage because prep work and product quality differ dramatically. Learn what every bid must include, what red flags to avoid, and how to compare quotes on equal footing.",
