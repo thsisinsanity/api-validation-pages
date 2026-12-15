@@ -15,6 +15,58 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "bathroom-addition-bid-comparison-guide",
+    title: "Bathroom Addition Bids: The Four Scope Differences That Explain a $40,000 Price Gap",
+    description: "Bathroom addition bids for the same project can range from $14,000 to $44,000 because contractors scope plumbing distance, structural changes, permits, and space type differently. Learn how to compare quotes on equal terms and what every bid must include.",
+    date: "2026-12-15",
+    readTime: "7 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are bathroom addition bids so far apart?",
+        answer: "Bathroom addition bids vary because four scope items have wildly different cost points that contractors price inconsistently: space type (converting existing vs. new addition), plumbing distance, structural changes, and permits. Converting existing space runs roughly 50% less than a true square-footage addition. Bids that differ by more than 20% almost always reflect different scope assumptions, not quality differences.",
+      },
+      {
+        question: "How much does a bathroom addition cost in 2026?",
+        answer: "Converting an existing room or closet into a bathroom typically runs $7,000\u201330,000. Building a true new addition (new square footage) runs $21,000\u201349,000 or more. Plumbing distance, structural changes, and permit scope are the biggest variables. Get at least three itemized bids before accepting any number.",
+      },
+      {
+        question: "Do I need permits to add a bathroom?",
+        answer: "Yes, in almost all jurisdictions. A bathroom addition typically requires three separate permits: a building permit, a plumbing permit, and an electrical permit. Permit fees total $800\u20132,500 for most bathroom additions. Any contractor who says permits are not required for a bathroom addition involving plumbing and electrical is a red flag.",
+      },
+      {
+        question: "What licenses does a bathroom addition contractor need?",
+        answer: "Three licenses are involved: a state general contractor or remodeling license for the lead contractor, a state plumbing license for new supply and drain line work, and a state electrical license for new circuits and outlets. Verify all three license holders through your state licensing board before signing any contract.",
+      },
+    ],
+  },
+  {
+    slug: "termite-treatment-bid-comparison-guide",
+    title: "Termite Treatment Bids: Why Three Quotes for the Same House Can Differ by $3,000",
+    description: "Termite treatment bids for the same infestation can vary from $750 to $3,200 because treatment method, linear footage covered, warranty terms, and ongoing monitoring costs are rarely standardized. Learn how to compare quotes accurately before signing.",
+    date: "2026-12-15",
+    readTime: "6 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are termite treatment bids so far apart?",
+        answer: "Termite treatment bids vary because different methods have fundamentally different cost structures. Spot treatment runs $350\u20131,000. A full liquid barrier runs $600\u20132,500. Bait systems cost $400\u20131,500 upfront plus $150\u2013500/year in monitoring. Fumigation runs $1,300\u20134,500. Comparing bottom-line prices without knowing the method is meaningless \u2014 you need to compare the same treatment type, same linear footage, and same warranty terms.",
+      },
+      {
+        question: "What is the average cost of termite treatment in 2026?",
+        answer: "The national average for termite treatment ranges from about $500 to $2,200 for most homes. Liquid barriers run $5\u201312 per linear foot. Whole-house fumigation runs $1,300\u20134,500. Bait systems have lower upfront costs but add $150\u2013500 per year in monitoring fees. The right method depends on the confirmed termite species.",
+      },
+      {
+        question: "What should every termite treatment bid include in writing?",
+        answer: "Every bid should include the confirmed termite species, the treatment method with product name, linear footage or station count covered, a treatment map showing exact locations, warranty length and re-treatment terms, what voids the warranty, and pricing broken out into inspection, treatment, and monitoring separately. A single-line total without these details is an incomplete bid.",
+      },
+      {
+        question: "Does a termite treatment company need to be licensed?",
+        answer: "Yes. Pest control companies applying termiticides must hold a state pest control license in every state. The individual applying restricted-use pesticides must also hold a state pesticide applicator certification. Verify the company's license status and check for complaints or disciplinary actions before signing any contract.",
+      },
+    ],
+  },
+  {
     slug: "home-security-system-bid-comparison-guide",
     title: "Home Security System Bids: Why Quotes Vary and What to Actually Compare",
     description: "Home security installation bids range from $299 to $1,200+ for the same house because companies use three different pricing models. Learn how to compare quotes, calculate total 36-month cost, spot contract traps, and verify your installer before signing.",
