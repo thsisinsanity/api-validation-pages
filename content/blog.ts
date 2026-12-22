@@ -15,6 +15,54 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "garage-conversion-bid-comparison-guide",
+    title: "Garage Conversion Bids: Why Quotes Differ by $27,000 and How to Compare Them",
+    description: "Garage conversion bids vary widely because contractors scope the floor, insulation, electrical service, HVAC, and permits differently. Learn what every quote must include and how to compare bids on equal terms.",
+    date: "2026-12-22",
+    readTime: "5 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are garage conversion bids so different?",
+        answer: "Garage conversion bids differ because contractors make different assumptions about the slab, insulation, electrical capacity, HVAC, permits, and finish level. Published averages sit near $40 per square foot, but real projects range from roughly $25 to over $100 per square foot depending on scope. A low bid often leaves out HVAC or electrical upgrades that a higher bid includes.",
+      },
+      {
+        question: "Does a garage conversion need a permit?",
+        answer: "Yes, in almost all jurisdictions. Converting a garage changes the use of the space, adds electrical load, and usually requires egress and fire-separation work. Typical permit costs run about $1,000 to $2,000 but vary by municipality. Skipping permits can cause problems with insurance claims and when you sell the home.",
+      },
+      {
+        question: "What should a garage conversion bid include?",
+        answer: "A complete bid itemizes floor leveling and moisture treatment, insulation with R-values, exterior infill of the garage door opening, electrical scope including circuits and any subpanel, the HVAC method, windows and egress, permits, flooring allowances, and a milestone-based payment schedule. A single lump-sum total with no breakdown cannot be compared reliably.",
+      },
+      {
+        question: "Does my garage conversion contractor need to be licensed?",
+        answer: "Yes. Garage conversions involve structural, electrical, and often mechanical work, and most states require a licensed contractor above a small dollar threshold. Electrical and HVAC work may require separate trade licenses. Verify license status, classification, and disciplinary history with your state board before signing.",
+      },
+    ],
+  },
+  {
+    slug: "smart-home-bid-comparison-guide",
+    title: "Smart Home Installation Bids: How to Compare Quotes That Range From $3,500 to $12,000",
+    description: "Smart home bids differ because installers propose different platforms, device counts, wiring, programming, and subscriptions. Learn what each quote must spell out and how to compare them fairly before you sign.",
+    date: "2026-12-22",
+    readTime: "5 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why do smart home installation bids vary so much?",
+        answer: "Smart home bids vary because installers propose different platforms, device counts, wiring work, and programming hours. Angi puts basic installation at $200 to $1,500, while advanced whole-home systems with custom integration run $2,500 to $10,000 or more. A low bid often covers a hub and a few devices you could mostly set up yourself.",
+      },
+      {
+        question: "Are there ongoing costs with a smart home system?",
+        answer: "Often, yes. Camera cloud storage, professional security monitoring, and some automation services carry recurring fees. Ask each installer for a five-year cost estimate that includes subscriptions and service plans, and find out whether the system keeps working if you cancel.",
+      },
+      {
+        question: "Does a smart home installer need a license?",
+        answer: "It depends on the work and the state. Plug-in devices generally need no license, but new wiring or connecting to your electrical panel usually requires a licensed electrician. Security and alarm installation, and sometimes low-voltage work, may have separate state licenses. Check your state board and verify the specific person doing the work.",
+      },
+    ],
+  },
+  {
     slug: "bathroom-addition-bid-comparison-guide",
     title: "Bathroom Addition Bids: The Four Scope Differences That Explain a $40,000 Price Gap",
     description: "Bathroom addition bids for the same project can range from $14,000 to $44,000 because contractors scope plumbing distance, structural changes, permits, and space type differently. Learn how to compare quotes on equal terms and what every bid must include.",
