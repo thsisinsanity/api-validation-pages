@@ -15,6 +15,162 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "kitchen-cabinet-installation-bid-comparison-guide",
+    title: "Kitchen Cabinet Installation Bids: Why Quotes Differ and How to Compare Them",
+    description: "Kitchen cabinet bids vary because contractors quote different cabinet grades, trim, demolition, and installation scope. Learn what every quote must specify and how to compare them fairly.",
+    date: "2026-12-26",
+    readTime: "6 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are kitchen cabinet installation bids so different?",
+        answer: "Cabinet bids differ because contractors quote different grades (stock, semi-custom, custom), measure linear footage differently, and include different trim, hardware, demolition, and labor. Sources commonly put installed stock cabinets around $100 to $300 per linear foot and custom from about $500 to $1,200 or more.",
+      },
+      {
+        question: "What should a kitchen cabinet bid include?",
+        answer: "A complete bid names the manufacturer, product line, box material, door style and finish, the linear footage by run, installation labor, trim and molding, hardware, old cabinet removal and disposal, any plumbing or electrical changes, lead time, the payment schedule, and the warranty, all in writing.",
+      },
+      {
+        question: "Does the linear-foot price include installation?",
+        answer: "Not always. Some linear-foot figures cover cabinets only and others include labor, and installers may count empty space for appliances in the total. Trim, hardware, and demolition are commonly separate line items, so ask each contractor to break out materials and labor.",
+      },
+      {
+        question: "Does a cabinet installer need a license?",
+        answer: "It depends on your state and the size of the job. Some states license cabinet installation under a general or specialty classification, and others exempt jobs below a dollar threshold. Check your state licensing board for an active license, the right classification, and any disciplinary history before signing.",
+      },
+    ],
+  },
+  {
+    slug: "heat-pump-installation-bid-comparison-guide",
+    title: "Heat Pump Installation Bids: Why Quotes Differ and How to Compare Them",
+    description: "Heat pump bids vary because contractors size equipment differently and include different ductwork, electrical, and rebate work. Learn what every quote must specify and how to compare them fairly.",
+    date: "2026-12-26",
+    readTime: "6 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are heat pump installation bids so different?",
+        answer: "Heat pump bids differ because contractors size the equipment differently, quote different system types (ducted or ductless), and include different ductwork, electrical, permit, and rebate work. Installation cost guides put the full range at roughly $4,000 to over $20,000.",
+      },
+      {
+        question: "What is a Manual J and should my heat pump bid include one?",
+        answer: "Manual J is the Air Conditioning Contractors of America method for calculating a home's heating and cooling loads room by room. A good bid is based on one, or an equivalent, because sizing by square footage or copying the old unit often leads to an oversized or undersized system.",
+      },
+      {
+        question: "What should a heat pump bid include?",
+        answer: "A complete bid lists the manufacturer and model numbers for the outdoor and indoor units, capacity and efficiency ratings, the load calculation, ductwork evaluation and repairs, electrical work, permits, removal of old equipment, rebates and who files them, and separate parts and labor warranties.",
+      },
+      {
+        question: "Does a heat pump installer need a license?",
+        answer: "In most states, yes. Heat pump work involves refrigerant, electrical connections, and often ductwork, so states typically require an HVAC or mechanical contractor license, sometimes alongside an electrical license. Check your state board for an active license, matching classification, and any discipline.",
+      },
+    ],
+  },
+  {
+    slug: "paver-patio-bid-comparison-guide",
+    title: "Paver Patio Bids: Why Quotes Differ by Thousands and How to Compare Them",
+    description: "Paver patio bids vary because contractors quote different base depths, paver products, edging, and drainage. Learn what every quote must specify and how to compare them fairly.",
+    date: "2026-12-24",
+    readTime: "5 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are paver patio bids so different?",
+        answer: "Paver patio bids differ because contractors quote different paver products, excavation depths, base thickness, edge restraints, and drainage work. Most sources put installed pavers at roughly $8 to $25 per square foot, so a low bid often reflects a thinner base or omitted items.",
+      },
+      {
+        question: "What should a paver patio bid include?",
+        answer: "A complete paver patio bid states the square footage, excavation depth, base material and thickness, compaction method, bedding sand, paver manufacturer and product line, edge restraints, slope for drainage, joint sand, debris removal, permit fees, and the workmanship warranty in writing.",
+      },
+      {
+        question: "How deep should the base be for a paver patio?",
+        answer: "Base depth depends on your soil and climate, so ask each contractor to state it and explain why. Whatever the depth, the base should be placed in thin layers of a few inches and compacted with a plate compactor, not dumped in one pass.",
+      },
+      {
+        question: "Does a paver patio contractor need a license?",
+        answer: "It depends on your state and the scope. Ground-level patios are exempt in some places, but walls, steps, and drainage work often require a licensed contractor. Check your state licensing board lookup for an active license, the right classification, and any disciplinary history before signing.",
+      },
+    ],
+  },
+  {
+    slug: "pool-enclosure-bid-comparison-guide",
+    title: "Pool Enclosure Bids: Why Quotes Differ by Thousands and How to Compare Them",
+    description: "Pool enclosure bids vary because contractors quote different materials, engineering, permits, and warranties. Learn what every quote must include and how to compare them fairly.",
+    date: "2026-12-24",
+    readTime: "5 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are pool enclosure bids so different?",
+        answer: "Pool enclosure bids differ because contractors quote different enclosure types, framing, coverings, sizes, and engineering. Angi lists roughly $8 to $15 per square foot for screen, $20 to $200 for polycarbonate, and $30 to $75 for glass, so the product itself drives most of the gap.",
+      },
+      {
+        question: "What should a pool enclosure bid include?",
+        answer: "A complete pool enclosure bid names the enclosure type, framing material, and covering, includes engineered plans and a wind-load rating, states who pulls the permit and pays its fee, lists doors, electrical, and slab work, and gives the manufacturer and workmanship warranties in writing.",
+      },
+      {
+        question: "Does a pool enclosure need a permit?",
+        answer: "A permanent pool enclosure generally needs a building permit, and the contractor usually applies for it. Angi reports fees commonly between $30 and $325. Portable covers rarely need one, but rules vary by city and county, so call your building department before work starts.",
+      },
+      {
+        question: "Does a pool enclosure contractor need a license?",
+        answer: "Usually yes. Enclosures are treated as permanent structures, so most jurisdictions expect a licensed contractor in a general, structural, or specialty category. Check your state licensing board lookup for an active license, the right classification, and any disciplinary history before signing.",
+      },
+    ],
+  },
+  {
+    slug: "skylight-installation-bid-comparison-guide",
+    title: "Skylight Installation Bids: Why Quotes Differ by Thousands and How to Compare Them",
+    description: "Skylight bids vary because contractors quote different unit types, roof and ceiling work, flashing methods, and warranties. Learn what every quote must include and how to compare them.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are skylight installation bids so different?",
+        answer: "Skylight bids differ because contractors quote different product types (fixed, vented, or solar tube), sizes, and amounts of roof framing, light shaft, and interior finishing. Angi puts installation at roughly $500 to $3,000 depending on type, so two bids can both be honest and still be far apart.",
+      },
+      {
+        question: "What should a skylight bid include?",
+        answer: "A complete skylight bid names the manufacturer and model, unit type and size, glazing, flashing method, any framing and light shaft work, interior finishing, permit fees, debris removal, and both the manufacturer and workmanship warranties in writing.",
+      },
+      {
+        question: "Does installing a skylight require a permit?",
+        answer: "Cutting a new roof opening usually requires a building permit and may need a framing inspection. Replacing a unit in an existing opening is sometimes exempt, but rules vary by city and county, so call your local building department before work starts.",
+      },
+      {
+        question: "Does a skylight installer need to be licensed?",
+        answer: "In most states, yes. Skylight work involves the roof and often the structure, so a licensed roofing or general contractor is typically required above a small dollar threshold. Check your state licensing board lookup for an active license, the right classification, and any disciplinary history before signing.",
+      },
+    ],
+  },
+  {
+    slug: "countertop-installation-bid-comparison-guide",
+    title: "Countertop Installation Bids: Why Quotes Differ by Thousands and How to Compare Them",
+    description: "Countertop bids vary because fabricators quote different slabs, square footage, edges, cutouts, and demolition. Learn what every quote must itemize and how to compare them fairly.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are countertop installation bids so different?",
+        answer: "Countertop bids differ because fabricators quote different materials, slab grades, square footage, edge profiles, cutouts, and demolition scope. Some quotes are material only and others are fully installed, so a per-square-foot number alone is not comparable to a total.",
+      },
+      {
+        question: "What should a countertop bid include?",
+        answer: "A complete countertop bid names the material, brand, color, slab grade, and thickness, states the square footage, itemizes the edge profile, sink and cooktop cutouts, and backsplash, and says whether old countertop removal, plumbing reconnection, and seam layout are included.",
+      },
+      {
+        question: "How long does countertop installation take after ordering?",
+        answer: "Most stone countertops are cut from a template made after the cabinets are installed, so the timeline is commonly two to four weeks or more from template to installation. Ask for the lead time in writing and what happens if the date slips.",
+      },
+      {
+        question: "Does a countertop installer need a license?",
+        answer: "It depends on your state and the scope. Stone installation may fall under a specialty or general contractor license, and plumbing or electrical reconnection may require a separately licensed tradesperson. Check your state licensing board lookup before you sign.",
+      },
+    ],
+  },
+  {
     slug: "garage-conversion-bid-comparison-guide",
     title: "Garage Conversion Bids: Why Quotes Differ by $27,000 and How to Compare Them",
     description: "Garage conversion bids vary widely because contractors scope the floor, insulation, electrical service, HVAC, and permits differently. Learn what every quote must include and how to compare bids on equal terms.",
