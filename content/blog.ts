@@ -15,6 +15,58 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "sewer-line-replacement-bid-comparison-guide",
+    title: "Sewer Line Replacement Bids: Why Quotes Differ by $16,500 and How to Compare Them",
+    description: "Sewer line replacement bids vary because contractors choose different methods, pipe lengths, restoration, and permit scopes. Learn what every quote must include and how to compare bids on equal terms.",
+    date: "2026-12-27",
+    readTime: "5 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are sewer line replacement bids so different?",
+        answer: "Sewer line bids differ because contractors choose different methods (trenchless or open-trench), assume different pipe lengths and depths, and treat restoration and permits differently. Published pricing ranges from roughly $50 to $250 per linear foot depending on method, so a low bid often leaves out restoration or inspection costs that a higher bid includes.",
+      },
+      {
+        question: "Is trenchless sewer replacement cheaper than digging?",
+        answer: "Not always. Per-foot prices for trenchless and open-trench work overlap. Trenchless usually saves money when the pipe runs under a driveway, patio, slab, or mature trees, where trenching adds demolition and restoration costs. In an open yard, traditional trenching may cost less.",
+      },
+      {
+        question: "What should a sewer line replacement bid include?",
+        answer: "A complete bid names the method, total footage and depth, pipe material and diameter, camera inspection, cleanout, permits and street-cut fees, restoration scope, a change-order process for unexpected conditions, warranty terms, and a milestone-based payment schedule. A single lump-sum total cannot be compared reliably.",
+      },
+      {
+        question: "Does a sewer line contractor need to be licensed?",
+        answer: "In most states, yes. Sewer work typically requires a plumbing, utility, excavation, or general contractor license depending on the state and project size. Verify license status, classification, and disciplinary history with your state board before signing.",
+      },
+    ],
+  },
+  {
+    slug: "french-drain-bid-comparison-guide",
+    title: "French Drain Bids: Why Quotes Differ by $14,000 and How to Compare Them",
+    description: "French drain bids vary because the term covers shallow yard drains and interior basement systems, with different footage, discharge points, and restoration. Learn what every quote must include.",
+    date: "2026-12-27",
+    readTime: "5 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are French drain bids so different?",
+        answer: "French drain bids differ because the term covers both exterior yard drains and interior basement systems. Angi lists exterior drains at about $10 to $50 per linear foot, while most sources put interior systems at roughly $40 to $100 per foot. Footage, depth, discharge point, and sump pump inclusion also change the total.",
+      },
+      {
+        question: "What is the difference between an interior and exterior French drain?",
+        answer: "An exterior French drain intercepts water in the yard before it reaches the foundation. An interior drain collects water already entering the basement and usually ends in a sump pump. Interior systems cost more because they require cutting concrete and installing a pump.",
+      },
+      {
+        question: "What should a French drain bid include?",
+        answer: "A complete bid states whether the drain is interior or exterior, total footage and trench depth, pipe, gravel, and filter fabric specs, the discharge point and any pump or dry well, restoration scope, permits, a change-order process, warranty terms, and milestone-based payments.",
+      },
+      {
+        question: "Does a drainage contractor need to be licensed?",
+        answer: "It depends on the state and the work. Exterior drainage may fall under a general contractor, landscape, or excavation license, and interior systems with pumps may involve plumbing or electrical licensing. Verify license status, classification, and disciplinary history with your state board before signing.",
+      },
+    ],
+  },
+  {
     slug: "kitchen-cabinet-installation-bid-comparison-guide",
     title: "Kitchen Cabinet Installation Bids: Why Quotes Differ and How to Compare Them",
     description: "Kitchen cabinet bids vary because contractors quote different cabinet grades, trim, demolition, and installation scope. Learn what every quote must specify and how to compare them fairly.",
