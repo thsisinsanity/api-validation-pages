@@ -15,6 +15,58 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "metal-roof-installation-bid-comparison-guide",
+    title: "Metal Roof Bids: Why Quotes Differ by $17,000 and How to Compare Them",
+    description: "Metal roof bids vary on panel type, metal gauge, underlayment, tear-off, flashing, and warranty. Learn what every quote must spell out and how to compare bids on equal terms.",
+    date: "2026-12-30",
+    readTime: "5 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are metal roof bids so different?",
+        answer: "Metal roof bids differ because contractors quote different panel systems, metals, and gauges, and treat tear-off, underlayment, and flashing differently. Published installed prices run roughly $4 to $12 per square foot for corrugated panels and about $9 to $18 or more for standing seam, so two accurate bids can describe very different roofs.",
+      },
+      {
+        question: "Is standing seam or corrugated metal roofing the better value?",
+        answer: "Standing seam costs roughly 40 to 60 percent more upfront but hides its fasteners and is commonly cited at 40 to 70 years of life. Corrugated costs less but uses exposed fasteners that some guides recommend checking every 5 to 7 years, with a commonly cited life of 30 to 50 years.",
+      },
+      {
+        question: "What should a metal roof bid include in writing?",
+        answer: "A complete bid names the panel profile and manufacturer, metal type and gauge, coating, underlayment, tear-off or overlay, flashing and trim, deck repair terms, permits, cleanup, manufacturer and workmanship warranties, a change-order process, and a milestone-based payment schedule.",
+      },
+      {
+        question: "Does a metal roofing contractor need a license?",
+        answer: "In most states, yes, usually a roofing or general contractor license, though thresholds vary and some states leave roofing to local jurisdictions. Confirm the license is active, covers roofing, and has no disciplinary history with your state board before signing.",
+      },
+    ],
+  },
+  {
+    slug: "stucco-repair-bid-comparison-guide",
+    title: "Stucco Repair Bids: Why Quotes Differ by $15,000 and How to Compare Them",
+    description: "Stucco repair bids vary because contractors disagree on hidden moisture damage, repair method, and whether the water source gets fixed. Learn how to compare bids on equal terms.",
+    date: "2026-12-30",
+    readTime: "5 min read",
+    category: "Homeowner Guides",
+    faqs: [
+      {
+        question: "Why are stucco repair bids so different?",
+        answer: "Stucco bids differ because contractors disagree on the cause and depth of the damage. A cosmetic patch and a full moisture remediation are different jobs. Published prices run from about $8 per square foot for crack repair to $30 to $50 per square foot for water damage repair.",
+      },
+      {
+        question: "How much does a stucco inspection cost?",
+        answer: "A stucco inspection typically costs about $500 to $1,500, with many sources citing an average near $850. Moisture meters and infrared scans screen for problem areas, and invasive probing is often needed to confirm and size hidden damage.",
+      },
+      {
+        question: "What should a stucco repair bid include?",
+        answer: "A complete bid names the repair type (patch, resurface, or remediation), square footage, moisture findings, the water source and how it is fixed, materials and coats, flashing and sealant work, finish and paint, a hidden-damage process, warranty, and milestone payments.",
+      },
+      {
+        question: "Does a stucco contractor need a license?",
+        answer: "In many states, yes. Stucco work is often covered by a plastering or specialty license, or a general contractor license above a dollar threshold. Rules vary, so confirm the license is active, covers the work, and has no disciplinary history.",
+      },
+    ],
+  },
+  {
     slug: "sewer-line-replacement-bid-comparison-guide",
     title: "Sewer Line Replacement Bids: Why Quotes Differ by $16,500 and How to Compare Them",
     description: "Sewer line replacement bids vary because contractors choose different methods, pipe lengths, restoration, and permit scopes. Learn what every quote must include and how to compare bids on equal terms.",
